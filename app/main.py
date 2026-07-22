@@ -28,6 +28,11 @@ _bookings: list[Booking] = []
 _next_id = 1
 
 
+@app.get("/")
+def root():
+    return {"message": "Mansion Booking Sample", "docs": "/docs"}
+
+
 @app.get("/health")
 def health():
     return {"status": "ok"}
